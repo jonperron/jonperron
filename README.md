@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm **Jonathan**, an Engineering Manager at [Lumapps](https://www.lumapps.com/), with over 10 years of experience in IT. I'm passionate about building technology that makes a positive impact on people's lives.
+I'm **Jonathan**, an Engineering Manager/Tech Lead, with over 10 years of experience in IT. I'm passionate about building technology that makes a positive impact on people's lives.
 
 ## 🌱 My Philosophy
 
@@ -38,11 +38,13 @@ I design projects with a **low-tech approach**, prioritizing **data privacy** an
 
 ## 🚀 Current Projects
 
-- **[navitia-mcp-server](https://github.com/jonperron/python-navitia-client)** - A Python MCP server enabling AI agents to interact with public transport APIs via Navitia.io
+- **[outbreak-map](https://github.com/jonperron/outbreak-map)** - A project to visualize and track outbreaks in real-time.
+- **[mauve-viewer](https://github.com/jonperron/mauve-viewer)** - A portage of Mauve, an interactive visualization and analysis of multi-genome alignments in the browser. 
 - **[med-assist](https://github.com/jonperron/med-assist)** - A AI-powered tool to help doctors summarize their patients' data
 
 ## 📁 Past Projects
 
+- **[navitia-mcp-server](https://github.com/jonperron/python-navitia-client)** - A Python MCP server enabling AI agents to interact with public transport APIs via Navitia.io
 - **[castly](https://github.com/jonperron/Castly)** - Send messages via email, SMS, or messaging apps using a single API—no matter the underlying provider.
 - **[cerberus](https://github.com/jonperron/cerberus)** - Open-source CCTV solution with real time recognition.
 - **[qualib](https://github.com/jonperron/qualib)**.
@@ -51,12 +53,16 @@ I design projects with a **low-tech approach**, prioritizing **data privacy** an
 
 I maintain several open-source libraries:
 
+- **[fihr-linter](https://github.com/jonperron/fihr-linter)** - A linter for FHIR resources to ensure compliance with healthcare data standards
 - **[carbem](https://github.com/jonperron/carbem)** - A Rust library to gather emission data from cloud providers
 - **[python-navitia-client](https://github.com/jonperron/python-navitia-client)** - An unofficial SDK for Navitia.io
-- **[airflow-providers-navitia](https://github.com/jonperron/airflow-providers-navitia)** - Apache Airflow provider for Navitia.io APIs
-- **[airflow-providers-lokalise](https://github.com/jonperron/airflow-providers-lokalise)** - Apache Airflow provider for Lokalise APIs
 
 📦 You can find some of my libraries on [PyPI](https://pypi.org/) (carbem, navitia-python-client) and [crates.io](https://crates.io/) (carbem)!
+
+## 🛠️ Unmaintained libraries
+
+- **[airflow-providers-navitia](https://github.com/jonperron/airflow-providers-navitia)** - Apache Airflow provider for Navitia.io APIs
+- **[airflow-providers-lokalise](https://github.com/jonperron/airflow-providers-lokalise)** - Apache Airflow provider for Lokalise APIs
 
 ## 🤝 Contributing to Open Source
 
