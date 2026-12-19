@@ -1,76 +1,66 @@
 # Hi there 👋
 
-I'm **Jonathan**, an Engineering Manager/Tech Lead, with over 10 years of experience in IT. I'm passionate about building technology that makes a positive impact on people's lives.
+I'm **Jonathan**, a **Senior Engineering Manager** with 10+ years in B2B SaaS and data engineering, including 5 years leading engineering teams of up to 15 engineers and managing Engineering Managers. I build teams that deliver predictably, and I stay close to the code on architecture and generative AI.
 
-## 🌱 My Philosophy
+💼 Open to **Engineering Manager, Senior EM, Engineering Director and Head of Engineering** roles. Let's talk on [LinkedIn](https://www.linkedin.com/in/jonperron).
 
-I design projects with a **low-tech approach**, prioritizing **data privacy** and **governance** to create sustainable and ethical solutions.
+## 📈 Impact Highlights
 
-## 💻 Technologies
+- 🏆 Took two teams to **DORA Elite** level
+- 🧩 Led a **monolith → microservices** migration (~1,000 req/min)
+- 📉 Cut customer support load by **75%** through a targeted technical redesign
+- 🤖 Cut functional notifications by **50%** with a Gen AI project (Jira tickets created by Gemini)
+- ⚡ Brought API creation from **5 days to half a day** by adding AI to the development workflow
+- 📊 Rolled out OKRs, KPIs and **Core 4** metrics across an engineering organization
+- 🌱 Redesigned the career path for a whole engineering organization and supported 3 internal promotions
 
-### Front-end
+## 🧭 Leadership Approach
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+- **Predictable delivery over heroics**: clear priorities, small batches, and metrics (DORA, Core 4) that guide decisions instead of judging people.
+- **Product and engineering together**: the technical roadmap is built with Product & Design, not next to them.
+- **Growing people on purpose**: regular 1:1s, honest feedback, and career paths that make the next step visible.
+- **Low-tech by default**: I favor sustainable, privacy-first and well-governed systems over complexity for its own sake.
 
-###  Back-end
+## 🤝 How to Work With Me
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+- I prefer **written context first**, then a conversation to decide.
+- **Bring me problems early**, even without a solution. Surprises are what hurt.
+- I give **direct and caring feedback**, and I ask for the same in return.
+- My calendar is open: if something matters to you, book time with me.
 
-### Data
+## 🛠️ Hands-on
 
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/-Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
-![Apache Beam](https://img.shields.io/badge/-Apache%20Beam-FF6600?style=flat-square&logo=apache&logoColor=white)
+I still build, mostly through **[Black Catz Lab](https://blackcatzlab.tech/)**, where I make useful tools with few resources.
 
-### Infra
+**Main tools:** Python · Rust · React · PostgreSQL · Airflow · Apache Beam · GCP · Kubernetes · Terraform
 
-![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Helm](https://img.shields.io/badge/-Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/-ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+### 🚀 Current Projects
 
-## 🚀 Current Projects
+- **[outbreak-map](https://github.com/jonperron/outbreak-map)** - Real-time OSINT mapping of disease outbreaks.
+- **[mauve-viewer](https://github.com/jonperron/mauve-viewer)** - A port of Mauve to the browser: interactive visualization and analysis of multi-genome alignments.
+- **[med-assist](https://github.com/jonperron/med-assist)** - An AI-powered tool that helps doctors summarize their patients' data.
 
-- **[outbreak-map](https://github.com/jonperron/outbreak-map)** - A project to visualize and track outbreaks in real-time.
-- **[mauve-viewer](https://github.com/jonperron/mauve-viewer)** - A portage of Mauve, an interactive visualization and analysis of multi-genome alignments in the browser. 
-- **[med-assist](https://github.com/jonperron/med-assist)** - A AI-powered tool to help doctors summarize their patients' data
+### 📦 Libraries I Maintain
 
-## 📁 Past Projects
+- **[fihr-linter](https://github.com/jonperron/fihr-linter)** - A linter for FHIR resources, to check compliance with healthcare data standards.
+- **[carbem](https://github.com/jonperron/carbem)** - A Rust library that gathers emission data from cloud providers ([PyPI](https://pypi.org/) & [crates.io](https://crates.io/)).
+- **[python-navitia-client](https://github.com/jonperron/python-navitia-client)** - An unofficial SDK and MCP server for Navitia.io public transport APIs.
 
-- **[navitia-mcp-server](https://github.com/jonperron/python-navitia-client)** - A Python MCP server enabling AI agents to interact with public transport APIs via Navitia.io
-- **[castly](https://github.com/jonperron/Castly)** - Send messages via email, SMS, or messaging apps using a single API—no matter the underlying provider.
-- **[cerberus](https://github.com/jonperron/cerberus)** - Open-source CCTV solution with real time recognition.
-- **[qualib](https://github.com/jonperron/qualib)**.
+### 📁 Past Projects
 
-## 🛠️ Libraries & Tools
+[castly](https://github.com/jonperron/Castly) (one API for email, SMS and messaging apps) · [cerberus](https://github.com/jonperron/cerberus) (open-source CCTV with real-time recognition) · [qualib](https://github.com/jonperron/qualib) · [airflow-providers-navitia](https://github.com/jonperron/airflow-providers-navitia) · [airflow-providers-lokalise](https://github.com/jonperron/airflow-providers-lokalise) (unmaintained)
 
-I maintain several open-source libraries:
+### 🌍 Open Source
 
-- **[fihr-linter](https://github.com/jonperron/fihr-linter)** - A linter for FHIR resources to ensure compliance with healthcare data standards
-- **[carbem](https://github.com/jonperron/carbem)** - A Rust library to gather emission data from cloud providers
-- **[python-navitia-client](https://github.com/jonperron/python-navitia-client)** - An unofficial SDK for Navitia.io
+I contribute to **[Boavizta API](https://github.com/Boavizta/boaviztapi)**, which measures the environmental impact of digital services.
 
-📦 You can find some of my libraries on [PyPI](https://pypi.org/) (carbem, navitia-python-client) and [crates.io](https://crates.io/) (carbem)!
+## 🎓 Certifications
 
-## 🛠️ Unmaintained libraries
-
-- **[airflow-providers-navitia](https://github.com/jonperron/airflow-providers-navitia)** - Apache Airflow provider for Navitia.io APIs
-- **[airflow-providers-lokalise](https://github.com/jonperron/airflow-providers-lokalise)** - Apache Airflow provider for Lokalise APIs
-
-## 🤝 Contributing to Open Source
-
-I actively contribute to projects like **[Boavizta API](https://github.com/Boavizta/boaviztapi)**, which helps measure the environmental impact of digital services.
+Professional Scrum Master I (PSM I) · Professional Scrum Product Owner I (PSPO I) · Green Software for Practitioners · ACV Numérique · TA101 – Introduction to Transactional Analysis
 
 ## 🎲 Hobbies
 
-When I'm not coding, you'll find me:
+When I'm not working, you'll find me:
 
 - 🎩 Performing **magic tricks** and exploring the art of illusion
 - 🚶‍♂️ Enjoying **Nordic walking** in nature
